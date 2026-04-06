@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Local runtime data
+.local/
+
+# Artifacts (keep structure, not generated outputs)
+artifacts/image_assets/*
+!artifacts/image_assets/.gitkeep
+
