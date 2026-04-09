@@ -1,0 +1,16 @@
+INT. COMPUTER LAB - DAY
+Rows of monitors glow as students type furiously.
+UMER: We need a system that turns prompts into scenes.
+(He sketches boxes and arrows in a notebook.)
+[VISUAL: overhead shot, soft daylight, close-up on notebook diagrams]
+SARA: Then we need a validator for uploaded scripts too.
+
+INT. COMPUTER LAB - LATER
+The whiteboard now shows “Scene Manifest” and “Character DB”.
+UMER: The output must be JSON, consistent characters, and visual cues per scene.
+SARA: And tools must be discovered dynamically via MCP.
+
+EXT. CAMPUS WALKWAY - EVENING
+They walk outside, laptops in hand.
+UMER: Tomorrow we demo: prompt in, structured screenplay out.
+[VISUAL: golden hour, handheld camera, shallow depth of field, students walking past]

@@ -1,1 +1,94 @@
-
+{
+  "version": "1.0",
+  "mode": "manual",
+  "title": null,
+  "logline": null,
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "heading": "INT. COMPUTER LAB - DAY",
+      "setting": null,
+      "time_of_day": null,
+      "characters": [
+        "UMER",
+        "SARA"
+      ],
+      "actions": [
+        "Rows of monitors glow as students type furiously.",
+        "He sketches boxes and arrows in a notebook."
+      ],
+      "dialogues": [
+        {
+          "speaker": "UMER",
+          "text": "We need a system that turns prompts into scenes."
+        },
+        {
+          "speaker": "SARA",
+          "text": "Then we need a validator for uploaded scripts too."
+        }
+      ],
+      "visual_cues": {
+        "camera": null,
+        "lighting": null,
+        "style": null,
+        "props": [],
+        "notes": "overhead shot, soft daylight, close-up on notebook diagrams"
+      }
+    },
+    {
+      "scene_id": "scene_02",
+      "heading": "INT. COMPUTER LAB - LATER",
+      "setting": null,
+      "time_of_day": null,
+      "characters": [
+        "UMER",
+        "SARA"
+      ],
+      "actions": [
+        "The whiteboard now shows “Scene Manifest” and “Character DB”."
+      ],
+      "dialogues": [
+        {
+          "speaker": "UMER",
+          "text": "The output must be JSON, consistent characters, and visual cues per scene."
+        },
+        {
+          "speaker": "SARA",
+          "text": "And tools must be discovered dynamically via MCP."
+        }
+      ],
+      "visual_cues": {
+        "camera": null,
+        "lighting": null,
+        "style": null,
+        "props": [],
+        "notes": null
+      }
+    },
+    {
+      "scene_id": "scene_03",
+      "heading": "EXT. CAMPUS WALKWAY - EVENING",
+      "setting": null,
+      "time_of_day": null,
+      "characters": [
+        "UMER"
+      ],
+      "actions": [
+        "They walk outside, laptops in hand."
+      ],
+      "dialogues": [
+        {
+          "speaker": "UMER",
+          "text": "Tomorrow we demo: prompt in, structured screenplay out."
+        }
+      ],
+      "visual_cues": {
+        "camera": null,
+        "lighting": null,
+        "style": null,
+        "props": [],
+        "notes": "golden hour, handheld camera, shallow depth of field, students walking past"
+      }
+    }
+  ]
+}

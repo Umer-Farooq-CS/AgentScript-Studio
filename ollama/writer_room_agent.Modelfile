@@ -1,0 +1,17 @@
+FROM qwen2.5:14b-instruct
+
+# No fixed SYSTEM prompt here (dynamic prompts will be provided by the app).
+
+# GENERATION PARAMETERS: balanced for structured JSON + creative writing
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.1
+PARAMETER num_predict 2500
+
+# PERFORMANCE & MEMORY: tuned for 14B on a single GPU
+PARAMETER num_gpu 50
+PARAMETER num_ctx 4096
+PARAMETER num_batch 256
+PARAMETER num_thread 8
+

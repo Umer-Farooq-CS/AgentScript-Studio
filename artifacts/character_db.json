@@ -1,1 +1,31 @@
-
+{
+  "version": "1.0",
+  "characters": [
+    {
+      "character_id": "char_01",
+      "name": "SARA",
+      "personality_traits": [
+        "collaborative",
+        "analytical"
+      ],
+      "appearance": null,
+      "reference_style": null,
+      "image_refs": [
+        "image_assets/char_01_z-image-turbo_00008_.png"
+      ]
+    },
+    {
+      "character_id": "char_02",
+      "name": "UMER",
+      "personality_traits": [
+        "determined",
+        "technical"
+      ],
+      "appearance": null,
+      "reference_style": null,
+      "image_refs": [
+        "image_assets/char_02_z-image-turbo_00009_.png"
+      ]
+    }
+  ]
+}

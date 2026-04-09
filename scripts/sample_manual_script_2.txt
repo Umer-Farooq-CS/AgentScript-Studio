@@ -1,0 +1,15 @@
+SCENE 1: INT. HOSTEL ROOM - NIGHT
+A desk lamp flickers. A student opens a terminal.
+ALI: Ollama is running. Let's generate the first draft.
+[VISUAL: moody lighting, tight close-up on terminal, subtle film grain]
+SARA: But the script still needs structure: headings, dialogue labels, actions.
+
+SCENE 2: INT. HOSTEL ROOM - CONTINUOUS
+The student pastes a prompt, then pauses.
+ALI: We should add visual cues in every scene.
+SARA: And keep character names consistent across scenes.
+
+SCENE 3: EXT. ROOFTOP - DAWN
+The sky turns pale blue as the city wakes.
+ALI: Once it's approved, we extract characters and generate reference images.
+[VISUAL: wide establishing shot, sunrise rim light, calm atmosphere]

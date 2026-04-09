@@ -1,0 +1,9 @@
+Write a 3-scene screenplay for Project Montage (Phase 1).
+
+Constraints:
+- Scenes must include headings, actions, dialogue labels, and strong visual cues.
+- Keep character identities consistent across all scenes.
+- Tone: sci-fi campus thriller, but still believable.
+
+Deliverable:
+- Produce the script as a structured scene manifest (JSON) with scenes, dialogues, actions, characters, and visual cues.

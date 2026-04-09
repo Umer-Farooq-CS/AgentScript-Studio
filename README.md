@@ -109,6 +109,8 @@ flowchart TD
 
 - **Python 3.10+**
 - **pip**
+- **Ollama** installed + running (local LLM)
+- **ComfyUI** installed + running (local image generation)
 
 ### Installation
 
@@ -134,7 +136,35 @@ flowchart TD
 
 4. **Configure environment:**
    - Copy `.env.example` → `.env`
-   - Fill required values (LLM + MCP + memory settings)
+   - Fill required values (LLM + MCP + memory + ComfyUI settings)
+
+### Start local services
+
+1. **Start Ollama**
+
+   - Ensure Ollama is running at `OLLAMA_HOST` (default `http://127.0.0.1:11434`)
+   - Ensure the model in `LLM_MODEL` exists (example):
+
+     ```bash
+     ollama pull qwen2.5:14b-instruct
+     ```
+
+2. **Start ComfyUI**
+
+   - If you use **ComfyUI Desktop**, set:
+     - **Host**: `127.0.0.1`
+     - **Port**: `8000` (or update `COMFYUI_URL`)
+   - Export a workflow JSON and set `COMFYUI_WORKFLOW_PATH`.
+     - The text prompt field should contain the literal placeholder `{{prompt}}`
+     - A sample workflow is included at `comfy/workflows/character_portrait.json`
+
+3. **Start the local MCP registry**
+
+   This project calls tools via a local MCP registry boundary (tool discovery + schema-driven invocation).
+
+   ```powershell
+   .\scripts\run_local.ps1 -Port 3333
+   ```
 
 ## Deliverables (Phase 1)
 
@@ -142,6 +172,8 @@ flowchart TD
 2. **`artifacts/character_db.json`** - Persistent character identity store
 3. **`artifacts/image_assets/`** - AI-generated character visuals
 4. **LangGraph workflow** + **MCP tool integration** + **persistent memory layer**
+
+> Note: by default, `artifacts/image_assets/*.png` is gitignored. For submission/demo, generate images locally and include them in your submission zip.
 
 ## Restrictions
 
@@ -155,6 +187,21 @@ flowchart TD
 - **[Setup](docs/setup.md)** - Local setup instructions
 - **[Phases](docs/phases/phase-00-repo-setup.md)** - Step-by-step implementation guide
 - **[Rubric checklist](docs/rubric-checklist.md)** - Rubric-aligned checklist
+
+## Run
+
+### Full workflow (recommended)
+
+```powershell
+# Manual script → validate → HITL → characters → images → memory → outputs
+python -m src.main run --script-path ".\scripts\sample_manual_script_1.txt" --approve
+
+# Prompt → script → HITL → characters → images → memory → outputs
+python -m src.main run --prompt "Write a 3-scene script with 2 characters..." --approve
+```
+
+During a run you will see step-by-step progress lines like:
+`[writer-room] step=scriptwriter ...`, `[writer-room] step=image ...` with timings.
 
 ## Author
 
